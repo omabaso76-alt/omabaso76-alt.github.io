@@ -101,7 +101,7 @@
       d.meta.interview = Object.assign({}, A, { step: 0 });
     });
     if (!saved) return PF.ui.toast('Could not save: browser storage is full or blocked.', 'error');
-    box.innerHTML = '<h2>Your portfolio just got a lot stronger ✓</h2><p class="muted" style="margin:.5rem 0 1.4rem">Headline, bio, headline numbers' + (A.pTitle.trim() ? ' and your featured project' : '') + ' are saved.</p><div class="row"><a class="btn primary" href="preview.html">Preview it</a><a class="btn secondary" href="experience.html">Polish your experience</a><a class="btn ghost" href="index.html">Dashboard</a></div>';
+    box.innerHTML = '<h2>Your portfolio just got a lot stronger ✓</h2><p class="muted" style="margin:.5rem 0 1.4rem">Headline, bio, headline numbers' + (A.pTitle.trim() ? ' and your featured project' : '') + ' are saved.</p><div class="row"><a class="btn primary" href="pdf.html">Download my PDF</a><a class="btn secondary" href="preview.html">Preview it</a><a class="btn ghost" href="experience.html">Polish your experience</a><a class="btn ghost" href="index.html">Dashboard</a></div>';
   }
   draw();
 })();

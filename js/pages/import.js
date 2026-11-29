@@ -139,7 +139,7 @@
       const saved = PF.store.update((d) => { PF.cv.merge(d, parsed, { mode, sections }); });
       if (!saved) return PF.ui.toast('Could not save: browser storage is full or blocked.', 'error');
       PF.ui.setDirty(false);
-      $('review').innerHTML = '<div class="card"><h2>Imported ✓</h2><p class="muted" style="margin:.4rem 0 1.2rem">Your first draft is ready. Two quick things make it much stronger:</p><ol class="steps"><li><b>Answer a few questions</b> so we can write your headline, bio and headline numbers.</li><li><b>Check each role</b> and add numbers to your achievements.</li></ol><div class="row" style="margin-top:1.4rem"><a class="btn primary" href="interview.html">Start the interview</a><a class="btn secondary" href="experience.html">Review experience</a><a class="btn ghost" href="preview.html">Preview</a></div></div>';
+      $('review').innerHTML = '<div class="card"><h2>Imported ✓</h2><p class="muted" style="margin:.4rem 0 1.2rem">Your first draft is ready. Two quick things make it much stronger:</p><ol class="steps"><li><b>Answer a few questions</b> so we can write your headline, bio and headline numbers.</li><li><b>Check each role</b> and add numbers to your achievements.</li></ol><div class="row" style="margin-top:1.4rem"><a class="btn primary" href="interview.html">Start the interview</a><a class="btn secondary" href="experience.html">Review experience</a><a class="btn ghost" href="pdf.html">Download PDF</a></div></div>';
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }

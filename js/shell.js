@@ -13,13 +13,13 @@
     pal: 'M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 0 0 4-4 9 9 0 0 0-9-10zM7.5 11h.01M10 7h.01M15 7h.01',
     eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z', rocket: 'M5 15c-1 1-2 4-2 4s3-1 4-2M14 4c3-1 6-1 6-1s0 3-1 6l-6 6-5-5zM9 15l-1 4 4-1',
     gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z',
-    out: 'M9 21H5V3h4M16 17l5-5-5-5M21 12H9', menu: 'M4 7h16M4 12h16M4 17h16'
+    dl: 'M12 4v11m0 0l-5-5m5 5l5-5M4 20h16', out: 'M9 21H5V3h4M16 17l5-5-5-5M21 12H9', menu: 'M4 7h16M4 12h16M4 17h16'
   };
   const svg = (n) => '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + IC[n] + '"/></svg>';
   const NAV = [
     ['index', 'Dashboard', 'dash'], ['import', 'Import CV', 'up'], ['interview', 'Interview', 'chat'], ['profile', 'Profile', 'user'],
     ['experience', 'Experience', 'brief'], ['education', 'Education', 'grad'], ['skills', 'Skills', 'spark'], ['projects', 'Projects', 'star'],
-    ['design', 'Design', 'pal'], ['preview', 'Preview', 'eye'], ['publish', 'Publish', 'rocket'], ['settings', 'Settings', 'gear']
+    ['design', 'Design', 'pal'], ['preview', 'Preview', 'eye'], ['pdf', 'Download PDF', 'dl'], ['publish', 'Publish', 'rocket'], ['settings', 'Settings', 'gear']
   ];
   const page = document.body.dataset.page;
   const cur = NAV.find((n) => n[0] === page);
